@@ -120,7 +120,7 @@ HTML_TEMPLATE = """
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Arduino Device Control</title>
+    <title>Light Controller</title>
     <style>
     {% raw %} {# Standard Jinja tag for raw block #}
         body { font-family: sans-serif; text-align: center; margin-top: 30px; background-color: #f4f4f4; }
